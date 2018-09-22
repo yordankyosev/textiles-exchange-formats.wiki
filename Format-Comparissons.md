@@ -1,3 +1,4 @@
-Software |TexGen | Wisetex | TexMind |
-Yarn Data | tg3 | ynxl | txm |
-Yarn Data |yarn| Yarn | Yarn |
+| Software | TexGen | Wisetex | TexMind | OTEF |
+| --- | --- | --- | --- | --- |
+|Yarn Data | tg3 | ynxl | txm | txml |
+|Yarn Data |yarn| Yarn | Yarn | |
